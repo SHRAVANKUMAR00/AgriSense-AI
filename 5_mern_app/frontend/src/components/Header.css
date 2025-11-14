@@ -1,0 +1,77 @@
+/* ===========================
+   PREMIUM GLASS NAVBAR
+=========================== */
+
+.main-navbar {
+  background: linear-gradient(to right, #f6d7a1, #c29247);
+  padding: 20px 30px;   /* 🔥 Increased height */
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  position: relative;
+  z-index: 10;
+}
+
+/* Logo + Title */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 5px;        /* small gap */
+}
+
+.navbar-icon {
+  font-size: 42px;       /* bigger sprout icon */
+  line-height: 1;
+  margin-right: 2px;
+}
+
+.navbar-title {
+  font-size: 2rem;       /* slightly larger title */
+  font-weight: 700;
+  margin: 0;
+  color: #eaffd8;
+}
+
+/* Navigation links */
+.nav-links {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.15rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  border-bottom: 2px solid #eaffd8;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .main-navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+  }
+
+  .nav-links {
+    margin-left: 0;
+  }
+
+  .nav-links a {
+    margin: 6px;
+    font-size: 1rem;
+  }
+}

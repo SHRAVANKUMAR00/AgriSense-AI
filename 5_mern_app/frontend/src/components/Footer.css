@@ -1,0 +1,142 @@
+/* =============================
+   FOOTER - TRANSPARENT GREEN GLASS
+============================= */
+
+.app-footer {
+  width: 100%;
+  margin-top: 30px;
+
+  /* 🌿 Transparent Light → Dark Green Gradient */
+  background: linear-gradient(
+    to right,
+    rgba(220, 255, 220, 0.22),
+    rgba(40, 90, 60, 0.24)
+  );
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  padding: 20px 20px;   /* 🔥 reduced height */
+  color: white;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.22);
+
+  position: relative;
+  z-index: 5;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-section h3 {
+  margin-bottom: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e8ffe8;
+}
+
+.footer-section p,
+.footer-section ul li,
+.footer-section a {
+  color: #f4fff4;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+
+/* ------------------------------
+   🌿 BULLET STYLE LEAF LIST
+-------------------------------- */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  width: fit-content;
+  text-align: left;
+}
+
+.footer-section ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+/* 🌿 LEAF ICON BULLET */
+.footer-section ul li::before {
+  content: "🌿";
+  font-size: 1rem;
+  color: #98ffb1;
+  display: flex;
+  align-items: center;
+}
+
+
+/* Remove underline on links */
+.footer-section a {
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #b9ffbf;
+  text-decoration: underline;
+}
+
+
+/* ------------------------------
+   SOCIAL ICONS
+-------------------------------- */
+.social-icons a {
+  color: white;
+  font-size: 1.3rem;
+  margin-right: 12px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #a6ffb0;
+  transform: scale(1.12);
+}
+
+
+/* ------------------------------
+   FOOTER BOTTOM
+-------------------------------- */
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #e2ffe2;
+  opacity: 0.9;
+}
+
+
+/* ------------------------------
+   MOBILE RESPONSIVE
+-------------------------------- */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section ul {
+    margin: auto;
+  }
+
+  .social-icons {
+    margin-top: 5px;
+  }
+}
