@@ -1,0 +1,1 @@
+{"Corn___Common_Rust": 0, "Corn___Gray_Leaf_Spot": 1, "Corn___Healthy": 2, "Corn___Northern_Leaf_Blight": 3, "Rice___Brown_Spot": 4, "Rice___Healthy": 5, "Rice___Leaf_Blast": 6, "Rice___Neck_Blast": 7, "Wheat___Brown_Rust": 8, "Wheat___Healthy": 9, "Wheat___Yellow_Rust": 10}
